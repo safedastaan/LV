@@ -1,0 +1,68 @@
+LIGHTHOUSE VERTICALS - BATCH 2 (ID 2) CAPTIONS
+
+Captions already name the series and the required line. Rotate the lines and hashtag sets.
+
+HOME FOR EX-MAS lines:
+  H1: Adding Home for Ex-Mas to my Christmas watchlist. Watch on the Lighthouse Verticals app.
+  H2: Can't wait to binge Home for Ex-Mas over Christmas break. Watch on Lighthouse Verticals.
+  H3: Home for Ex-Mas is exactly the kind of romance I love watching over the holidays. Watch on Lighthouse Verticals.
+  H4: Finally have time to binge Home for Ex-Mas over Christmas break. Watch on the Lighthouse Verticals app.
+HOME FOR EX-MAS hashtags (5 each):
+  HT1: #HomeForExMas #LighthouseVerticals #ChristmasMovies #RomanceDrama #ChristmasBreak
+  HT2: #HomeForExMas #LighthouseVerticals #HolidayRomance #VerticalDrama #ChristmasWatchlist
+  HT3: #HomeForExMas #LighthouseVerticals #ChristmasRomance #BingeWatch #HallmarkVibes
+
+GREASE AND GRACE lines:
+  G1: Grease and Grace is my latest obsession. Watch on the Lighthouse Verticals app.
+  G2: One episode of Grease and Grace turned into an entire binge. Watch on Lighthouse Verticals.
+  G3: Finally have time to binge Grease and Grace over Christmas break. Watch on Lighthouse Verticals.
+  G4: Adding Grease and Grace to my Christmas watchlist. Watch on the Lighthouse Verticals app.
+GREASE AND GRACE hashtags (5 each):
+  GT1: #GreaseAndGrace #LighthouseVerticals #RomanceDrama #VerticalDrama #SlowBurn
+  GT2: #GreaseAndGrace #LighthouseVerticals #MechanicRomance #BingeWatch #RomanceSeries
+  GT3: #GreaseAndGrace #LighthouseVerticals #ChristmasBreak #RomanticTension #VerticalDrama
+
+Post = hook + blank line + caption line + blank line + hashtag set.
+YouTube title: <series> | <hook>. Description: caption line + hashtags + #Shorts. Public, Shorts, not made for kids, US, English.
+
+CLIPS:
+  LW01.mp4 | Grease and Grace | Her dream job is one promotion away | line G1, hashtags GT1
+  LW02.mp4 | Grease and Grace | Her life plan is very specific | line G2, hashtags GT2
+  LW03.mp4 | Grease and Grace | Famous last words: "It might be fixed by now" | line G3, hashtags GT3
+  LW04.mp4 | Grease and Grace | She had it figured out. Then he showed up. | line G4, hashtags GT1
+  LW05.mp4 | Grease and Grace | Something is different about this morning | line G1, hashtags GT2
+  LW06.mp4 | Grease and Grace | She asked the question everyone was thinking | line G2, hashtags GT3
+  LW07.mp4 | Grease and Grace | Just friends? Nobody's buying it. | line G3, hashtags GT1
+  LW08.mp4 | Home for Ex-Mas | The matchmaking attempt nobody asked for | line H4, hashtags HT2
+  LW09.mp4 | Home for Ex-Mas | "Should be you." Awkward silence. | line H1, hashtags HT3
+  LW10.mp4 | Home for Ex-Mas | Her request was simple: help Uncle Caleb smile | line H2, hashtags HT1
+  LW11.mp4 | Home for Ex-Mas | She only agreed to stay two weeks | line H3, hashtags HT2
+  LW12.mp4 | Home for Ex-Mas | His mother has opinions about her return | line H4, hashtags HT3
+  LW13.mp4 | Home for Ex-Mas | Every Christmas pageant has a Mary | line H1, hashtags HT1
+  LW14.mp4 | Home for Ex-Mas | He can't stop smiling at her | line H2, hashtags HT2
+  LW15.mp4 | Home for Ex-Mas | Someone just gave Grace the backstory | line H3, hashtags HT3
+  LW16.mp4 | Home for Ex-Mas | Grace sees where this is going | line H4, hashtags HT1
+  LW17.mp4 | Home for Ex-Mas | How a charity video backfired badly | line H1, hashtags HT2
+  LW18.mp4 | Home for Ex-Mas | Nobody asked to be anyone's charity case | line H2, hashtags HT3
+  LW19.mp4 | Home for Ex-Mas | The whole town saw it in the group chat | line H3, hashtags HT1
+  LW20.mp4 | Home for Ex-Mas | She really thinks she ruined everything | line H4, hashtags HT2
+  LW21.mp4 | Home for Ex-Mas | She's begging for one last favor | line H1, hashtags HT3
+  LW22.mp4 | Home for Ex-Mas | Comments flooded in. The donation disappeared. | line H2, hashtags HT1
+  LW23.mp4 | Home for Ex-Mas | The truth hurts more at Christmas | line H3, hashtags HT2
+  LW24.mp4 | Home for Ex-Mas | The pageant is over. Now come the thank yous. | line H4, hashtags HT3
+  LW25.mp4 | Home for Ex-Mas | A town that shows up for each other | line H1, hashtags HT1
+  LW26.mp4 | Home for Ex-Mas | One name left on his thank-you list | line H2, hashtags HT2
+  LW27.mp4 | Home for Ex-Mas | Her answer about the gala surprised everyone | line H3, hashtags HT3
+  LW28.mp4 | Home for Ex-Mas | She promised the best pageant this town has seen | line H4, hashtags HT1
+  LW29.mp4 | Home for Ex-Mas | "Please help my uncle smile." She couldn't say no. | line H1, hashtags HT2
+  LW30.mp4 | Home for Ex-Mas | "No promises, but I'll help." Sure she will. | line H2, hashtags HT3
+  LW31.mp4 | Home for Ex-Mas | The pageant rehearsal everyone was proud of | line H3, hashtags HT1
+  LW32.mp4 | Home for Ex-Mas | Ava helped. Then came the warning. | line H4, hashtags HT2
+  LW33.mp4 | Home for Ex-Mas | She broke his heart once. Will she again? | line H1, hashtags HT3
+  LW34.mp4 | Home for Ex-Mas | When the ad says you're a charity case | line H2, hashtags HT1
+  LW35.mp4 | Home for Ex-Mas | The sponsor video no one saw coming | line H3, hashtags HT2
+  LW36.mp4 | Home for Ex-Mas | One favor to take it all down | line H4, hashtags HT3
+  LW37.mp4 | Home for Ex-Mas | Then came the comments. Then the cancellation. | line H1, hashtags HT1
+  LW38.mp4 | Home for Ex-Mas | No money, no pageant, one very worried kid | line H2, hashtags HT2
+  LW39.mp4 | Home for Ex-Mas | Small towns say thank you differently | line H3, hashtags HT3
+  LW40.mp4 | Home for Ex-Mas | The applause that led to one more name | line H4, hashtags HT1
